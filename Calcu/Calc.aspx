@@ -51,6 +51,12 @@
                     <td>
                         <asp:Button ID="btnMul" runat="server" OnClick="btnMul_Click" Text="Mul" />
                     </td>
+                    <td>
+                        <asp:Button ID="btnDiv" runat="server"  Text="Div" Width="60px" OnClick="btnDiv_Click" />
+                    </td>
+                    <td>
+                        <asp:Button ID="btnMod" runat="server"  Text="Mod" Width="60px" OnClick="btnMod_Click" />
+                    </td>
                 </tr>
             </table>
         </div>

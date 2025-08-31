@@ -28,6 +28,22 @@ namespace Calcu
             txtResult.Text = c.ToString();
         }
 
+        protected void btnDiv_Click(object sender, EventArgs e)
+        {
+            a=Convert.ToInt32(txtFirst.Text);
+            b=Convert.ToInt32(txtSecond.Text);
+            c = a / b;
+            txtResult.Text = c.ToString();
+        }
+
+        protected void btnMod_Click(object sender, EventArgs e)
+        {
+            a=Convert.ToInt32(txtFirst.Text);
+            b=Convert.ToInt32(txtSecond.Text);
+            c = a % b;
+            txtResult.Text = c.ToString();
+        }
+
         protected void Page_Load(object sender, EventArgs e)
         {
 

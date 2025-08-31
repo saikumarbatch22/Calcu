@@ -114,6 +114,24 @@ namespace Calcu
         protected global::System.Web.UI.WebControls.Button btnMul;
 
         /// <summary>
+        /// btnDiv control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnDiv;
+
+        /// <summary>
+        /// btnMod control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnMod;
+
+        /// <summary>
         /// btnAdd control.
         /// </summary>
         /// <remarks>
