@@ -11,7 +11,7 @@
         <div>
             <div>
                 <asp:Label ID="lblLangauge" runat="server" Text="Please enter Mother Tongue"></asp:Label><br />
-                <asp:RadioButton ID="rdoTamil" runat="server" GroupName="Lang" Text="Tamil" /><br />
+                <asp:RadioButton ID="rdoTamil" runat="server" GroupName="Lang" Text="Tamil" AutoPostBack="True" OnCheckedChanged="rdoTamil_CheckedChanged" /><br />
                 <asp:RadioButton ID="rdoEnglish" runat="server" GroupName="Lang" Text="English" /><br />
                 <asp:RadioButton ID="rdoHindi" runat="server" GroupName="Lang" Text="Hindi" /><br />
                 <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click"  /><br />

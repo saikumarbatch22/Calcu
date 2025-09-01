@@ -33,5 +33,13 @@ namespace Calcu
                 lblResult.Text = "Please select your mother tongue.";
             }
         }
+
+        protected void rdoTamil_CheckedChanged(object sender, EventArgs e)
+        {
+            if (rdoTamil.Checked)
+            {
+                lblResult.Text = "You have selected Tamil as your mother tongue.";
+            }
+        }
     }
 }
