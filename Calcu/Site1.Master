@@ -1,0 +1,32 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Calcu.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <%-- Design the Master page with Home, About, Contact links and Header and Footer sections.--%>
+ <a href="WebForm2.aspx">Home</a> |
+ <a href="About.aspx">About</a> |
+ <a href="Contact.aspx">Contact</a>
+ <hr />
+ <asp:Label ID="HeaderLabel" runat="server" Text="Welcome to Calcu Application" Font-Bold="True" Font-Size="Large"></asp:Label>
+ <hr />
+<%-- <asp:ContentPlaceHolder ID="MainContent" runat="server">--%>
+ <%-- </asp:ContentPlaceHolder>--%>
+  <hr />
+  <asp:Label ID="FooterLabel" runat="server" Text="© 2024 Calcu Application" Font-Italic="True"></asp:Label>
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
